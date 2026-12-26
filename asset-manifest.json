@@ -1,18 +1,18 @@
 {
   "files": {
-    "main.css": "/dream/static/css/main.c7cf8703.css",
-    "main.js": "/dream/static/js/main.6cc1a302.js",
+    "main.css": "/dream/static/css/main.8e6e2b4d.css",
+    "main.js": "/dream/static/js/main.0e8648d2.js",
     "static/js/453.49834109.chunk.js": "/dream/static/js/453.49834109.chunk.js",
     "static/media/spiderman-bg.png": "/dream/static/media/spiderman-bg.af0131894233c8a1939e.png",
     "static/media/spiderman-web-strand.png": "/dream/static/media/spiderman-web-strand.ba26f72c5919d574e7cc.png",
     "static/media/spiderman-mask.png": "/dream/static/media/spiderman-mask.0a92e7c1903dacfdc252.png",
     "index.html": "/dream/index.html",
-    "main.c7cf8703.css.map": "/dream/static/css/main.c7cf8703.css.map",
-    "main.6cc1a302.js.map": "/dream/static/js/main.6cc1a302.js.map",
+    "main.8e6e2b4d.css.map": "/dream/static/css/main.8e6e2b4d.css.map",
+    "main.0e8648d2.js.map": "/dream/static/js/main.0e8648d2.js.map",
     "453.49834109.chunk.js.map": "/dream/static/js/453.49834109.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.c7cf8703.css",
-    "static/js/main.6cc1a302.js"
+    "static/css/main.8e6e2b4d.css",
+    "static/js/main.0e8648d2.js"
   ]
 }
